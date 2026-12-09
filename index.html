@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Image Gallery</h1>
+
+    <p>Welcome to my photo gallery</p>
+    <div class="navigation">
+    <button onclick="previousImage()">Previous</button>
+    <button onclick="nextImage()">Next</button>
+</div>
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('travel')">Travel</button>
+    <button onclick="filterImages('animals')">Animals</button>
+</div>
+    <div class="gallery">
+
+    <div class="image" data-category="nature">
+        <img src="https://picsum.photos/id/10/400/300">
+        <h3>Nature</h3>
+    </div>
+
+    <div class="image" data-category="nature">
+        <img src="https://picsum.photos/id/20/400/300">
+        <h3>Forest</h3>
+    </div>
+
+    <div class="image" data-category="nature">
+        <img src="https://picsum.photos/id/30/400/300">
+        <h3>Mountain</h3>
+    </div>
+
+    <div class="image" data-category="nature">
+        <img src="https://picsum.photos/id/40/400/300">
+        <h3>Beach</h3>
+    </div>
+
+    <div class="image" data-category="nature">
+        <img src="https://picsum.photos/id/50/400/300">
+        <h3>Flowers</h3>
+    </div>
+
+    <div class="image" data-category="travel">
+        <img src="https://picsum.photos/id/60/400/300">
+        <h3>Travel</h3>
+    </div>
+    <div class="image" data-category="animals">
+    <img src="https://picsum.photos/id/237/400/300">
+    <h3>Animals</h3>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
